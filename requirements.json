@@ -1,0 +1,39 @@
+{
+  "project_name": "تطبيق محفظة إلكترونية للأعمال مع متابعة فواتير ودفع آلي",
+  "project_type": "ecommerce",
+  "color_palette": "indigo-500 and slate-900",
+  "modules": [
+    "invoices",
+    "payments",
+    "companies"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_invoices",
+    "make_payment",
+    "company_profile"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login",
+      "register"
+    ],
+    "user": [
+      "index",
+      "list_invoices",
+      "make_payment",
+      "company_profile"
+    ],
+    "admin": [
+      "index",
+      "list_invoices",
+      "make_payment",
+      "company_profile",
+      "register",
+      "login"
+    ]
+  }
+}
